@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>example 9</title>
+    <style>html{ box-sizing: border-box;}
+        *,*::after,*::before{ box-sizing: inherit;}
+        span {
+            background-color: lightskyblue;
+            padding: 20px;
+            border: 3px solid rgb(0, 83, 128);
+            margin-top: 10px;
+        }
+
+        div {
+
+            background-color: orchid;
+            border: 2px solid rgb(195, 0, 255);
+            margin-top: 10px;
+
+        }
+
+
+        H1 {
+            color: blue;
+            text-decoration: none;
+
+        }
+
+        header {
+
+            color: #fff;
+        background-color: royalblue;
+                border-bottom: 10px solid navy;
+
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 0 0 30px 30px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+            padding: 50px;
+            width: 100vw;
+        }
+
+        section {
+            margin: 20px;
+            /* border: 7px solid blue; */
+            width: 100vw;
+        }
+        .div1{
+         
+            /* border: 7px solid orange; */
+            background-color: #fff;
+
+
+        }
+
+        .div1nside{
+        border: 3px solid  black;
+        margin: 0;
+        width:100%;
+        }
+        .p1{
+        
+        margin: 10px; 
+        
+        /* border: 7px solid red; */
+        box-sizing: border-box;
+
+        }
+        .span1{
+        
+            width: 33.3%;
+          
+        }
+        
+            .mediapx {
+
+                color: royalblue;
+                text-align: center;
+
+
+            }
+.styledDivs{
+                background-color: #fff;
+
+        border: 1.5px solid rebeccapurple
+
+}
+
+.div2{
+
+  font-weight: bold; 
+  color: whitesmoke;
+  text-align: center;
+  padding: 10px;
+  margin: 10px;
+
+}
+.exDiv,.exSpan{
+
+ text-align: center;
+  padding: 10px;
+  margin: 10px;}
+h5{
+
+margin: 0 10px;
+}
+.shortcuts{
+border: 3px solid black ; width:300px; margin: 0 auto ; text-align: center; ;
+border-radius: 8px;
+}
+        a {
+            border: 3px solid brown;
+            display: block;
+            width: 150px;
+            margin: auto;
+            background-color: orange;
+            padding: 30px;
+            border-radius: 8px;
+
+        }
+        footer{
+        width: 100vw;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 10px;
+        background-color: royalblue;
+        color: white;
+        margin-top: 20px;
+        border-top: 10px solid navy;
+        border-radius: 30px 30px 0 0;
+        }
+
+        @media (max-width:280px) {
+
+            *{ font-size: 12px; }
+            h2{ font-size: 16px; }
+            h3{ font-size: 14px; }
+            header{ font-size: 16px; padding: 20px;}
+            section{ font-size: 12px; }
+
+            .shortcuts{ width:100vw;
+            }
+            a{width:100%;
+            padding: 5px;}
+           
+           
+        }
+    </style>
+</head>
+
+<body>
+    <header class="media200px">
+        css span , div ,id and class
+    </header>
+    <section >
+
+
+        <div class="div1">
+            <h3 class="mediapx">Styled Spans </h3>
+            <h5 class="media200px">definition of of span: its inline element can use as container( parent element) but
+                does not means any thing to the document flow</h5>
+            <br>
+            <br>
+            <br>
+
+            <div  class="div1nside ">
+
+                <h4 class="exSpan">Styled Spans Example</h4>
+                <br>
+                <br>
+                <div class="media200px" style="display: flex; flex-wrap: wrap; border: none;">
+
+                    <span 
+                        style="background-color: lightgreen;  font-weight: bold; border: 2px solid green; " class="span1">styled
+                        span1</span>
+                    <span style="color: red; font-weight: bold;"class="span1" >styled span2</span>
+                    <span style="color: purple;font-weight: bold;" class="span1">styled span3</span>
+                </div>
+                <br>
+                <br>
+                <br>
+
+            </div>
+            <br>
+            <br>
+            <br>
+            
+            <p class="p1" ><strong>Example:</strong>This is a paragraph with a
+                <span style="color: red; font-weight: bold; padding: 0;">styled span</span> inside it.</p>
+
+        </div>
+
+        <div class="styledDivs">
+            <h3  class="mediapx">Styled Divs </h3>
+            <h5 >definition of of div: its block element can use as container( parent element) but
+                does not means any thing to the document flow</h5>
+            <br>
+            <br>
+            <br>
+            <div style="border: 3px solid black; background-color: #fff;  ">
+
+                <h4 class="exDiv">Styled Divs Example</h4>
+                <br>
+                <br>
+
+                <div class="div2" >styled div1</div>
+                <div class="div2" >styled div2</div>
+                <div class="div2">styled div3</div>
+            </div>
+        </div>
+        <div id="uniqueDiv"
+            style="background-color: lightgreen; padding: 20px; border: 2px solid green; margin-top: 10px; ">
+            This div has a unique ID.
+        </div>
+
+        <div class="commonClass"
+            style="background-color: lightcoral; padding: 20px; border: 2px solid red; margin-top: 10px;">
+            This div has a common class.
+        </div>
+
+        <div class="commonClass"
+            style="background-color: lightcoral; padding: 20px; border: 2px solid red; margin-top: 10px;">
+            This is another div with the same common class.
+        </div>
+
+    </section>
+    <br>
+    <br>
+    <div class="shortcuts" style="">
+        <br>
+        <div style="font-size: 18px; font-style: italic; font-weight: 700; text-align: center; width:100%;border: none ;
+
+padding: 0;">short cuts for html and css:</div>
+        <br>
+
+        <a href="cheatsheet-a5.pdf" target="_blank">Download Cheatsheet</a>
+    </div>
+<footer >
+    <p>&copy;  design by learn with mohamed.</p>
+</footer>
+</body>
+
+</html>
